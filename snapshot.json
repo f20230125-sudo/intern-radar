@@ -1,9 +1,78 @@
 {
  "schema_version": 1,
  "rules_version": 5,
- "generated_at": "2026-12-11T03:21:05+00:00",
- "started_at": "2026-12-11T03:19:54+00:00",
+ "generated_at": "2026-12-11T20:46:03+00:00",
+ "started_at": "2026-12-11T20:44:15+00:00",
  "roles": [
+  {
+   "id": "workday:medtronic:MedtronicCareers:R81569",
+   "slug": "medtronic-ibp-process-specialist-temporary-242c09",
+   "employer": "Medtronic",
+   "board": "workday:medtronic:MedtronicCareers",
+   "system": "workday",
+   "title": "IBP Process Specialist (Temporary)",
+   "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Dubai-Dubai-United-Arab-Emirates/IBP-Process-Specialist--Temporary-_R81569-1",
+   "places": [
+    {
+     "emirate": "Dubai",
+     "raw": "Dubai, Dubai, United Arab Emirates"
+    }
+   ],
+   "elsewhere": 0,
+   "kind": "first_job",
+   "kind_reason": "asks for \"0+ years of experience\"",
+   "fields": [
+    "Other"
+   ],
+   "skills": [
+    "Excel",
+    "Power BI",
+    "Data analysis",
+    "Dashboards and reporting",
+    "Financial modelling",
+    "Sales",
+    "Operations and logistics",
+    "Process improvement"
+   ],
+   "facts": {
+    "pay": {
+     "value": "paid",
+     "label": "Paid, amount not stated",
+     "evidence": "Medtronic offers a competitive Salary and flexible Benefits Package",
+     "source": "text",
+     "mark": "competitive Salary"
+    },
+    "duration": {
+     "value": "11-11-month",
+     "label": "11 months",
+     "evidence": "The NextGen Academy is an 11-month immersive development program designed to launch careers in medical technology through hands-on experience, structured learning, and collaboration with diverse teams across the region.",
+     "source": "text",
+     "mark": "11-month"
+    },
+    "stage": {
+     "value": "degree",
+     "label": "Bachelor's or Master's degree",
+     "evidence": "Bachelor's degree with 2+ years of experience OR master's degree with 0+ years of experience in Business Administration, Supply Chain Management, Finance, Operations Management, Business Analytics, or a related field.",
+     "source": "text",
+     "mark": "Bachelor's"
+    },
+    "mode": {
+     "value": "hybrid",
+     "label": "Hybrid",
+     "evidence": "This temporary position is based in Dubai, United Arab Emirates, with a Flex (hybrid) work arrangement.",
+     "source": "text",
+     "mark": "hybrid"
+    }
+   },
+   "department": null,
+   "excerpt": "Your unique talents will help shape the future of healthcare while building a career grounded in purpose, growth, and impact. Travel is not expected as part of this role.",
+   "posted_at": "2026-12-11T00:00:00+00:00",
+   "first_seen": "2026-12-11T20:44:15+00:00",
+   "last_seen": "2026-12-11T20:44:15+00:00",
+   "changed_at": null,
+   "status": "open",
+   "closed_at": null
+  },
   {
    "id": "workday:visa:Visa:REF091304W",
    "slug": "visa-business-associate-c93dea",
@@ -101,7 +170,7 @@
    "excerpt": "Are you willing to dive deep to develop those solutions and deliver results? We are looking for finance Interns to work alongside, and support managers gaining a deep insight into the financial systems, processes, and controls used to record Amazon’s growing volume of daily, weekly, and monthly…",
    "posted_at": "2026-11-26T00:00:00+00:00",
    "first_seen": "2026-11-26T15:02:13+00:00",
-   "last_seen": "2026-12-11T03:19:54+00:00",
+   "last_seen": "2026-12-11T20:44:15+00:00",
    "changed_at": null,
    "status": "open",
    "closed_at": null
@@ -164,7 +233,7 @@
    "excerpt": "Note: You must have the right to work in the country of employment by the start date. Amazon is looking for ambitious, curious and versatile candidates to join our unique world as interns.",
    "posted_at": "2026-11-26T00:00:00+00:00",
    "first_seen": "2026-11-26T15:02:13+00:00",
-   "last_seen": "2026-12-11T03:19:54+00:00",
+   "last_seen": "2026-12-11T20:44:15+00:00",
    "changed_at": null,
    "status": "open",
    "closed_at": null
@@ -231,7 +300,7 @@
    "excerpt": "This role is open to UAE nationals (Emiratis) only As a DC Infra Engineer Intern at Amazon Web Services (AWS), you will work alongside an experienced, cross-disciplinary team to provide full life-cycle support to AWS data centers — from design inception through site improvement and maintenance.",
    "posted_at": "2026-11-24T00:00:00+00:00",
    "first_seen": "2026-11-24T17:32:53+00:00",
-   "last_seen": "2026-12-11T03:19:54+00:00",
+   "last_seen": "2026-12-11T20:44:15+00:00",
    "changed_at": null,
    "status": "open",
    "closed_at": null
@@ -275,7 +344,7 @@
    "excerpt": "As a Merchant Field & Marketing Intern, you will be Tamara's on-ground representative across assigned partner stores. You will help ensure Tamara is visible, understood, and confidently recommended by store teams.",
    "posted_at": "2026-11-23T05:13:50-05:00",
    "first_seen": "2026-11-23T21:14:51+00:00",
-   "last_seen": "2026-12-11T03:19:54+00:00",
+   "last_seen": "2026-12-11T20:44:15+00:00",
    "changed_at": null,
    "status": "open",
    "closed_at": null
@@ -348,7 +417,7 @@
    "excerpt": "External Affairs Intern opportunity is open for UAE Nationals As an External Affairs Intern, you will gain valuable exposure to the pharmaceutical industry and learn how communication, stakeholder engagement, and corporate reputation initiatives support business priorities and patient outcomes.",
    "posted_at": "2026-11-17T00:00:00+00:00",
    "first_seen": "2026-11-19T12:53:49+00:00",
-   "last_seen": "2026-12-07T07:53:19+00:00",
+   "last_seen": "2026-12-11T20:44:15+00:00",
    "changed_at": null,
    "status": "open",
    "closed_at": null
@@ -399,7 +468,7 @@
    "excerpt": "Join us as a Junior Marine Underwriter to play your part in that transformation. It’s an opportunity to grow your skills and experience as a valued member of the team.",
    "posted_at": "2026-11-13T00:00:00+00:00",
    "first_seen": "2026-11-13T07:50:38+00:00",
-   "last_seen": "2026-12-08T20:18:49+00:00",
+   "last_seen": "2026-12-11T20:44:15+00:00",
    "changed_at": null,
    "status": "open",
    "closed_at": null
@@ -430,26 +499,26 @@
     "Marketing"
    ],
    "facts": {
-    "mode": {
-     "value": "remote",
-     "label": "Remote",
-     "evidence": "Remote-first, work-from-home arrangement (may vary depending on the nature of the role and team)",
-     "source": "text",
-     "mark": "Remote-first"
-    },
     "pay": {
      "value": "paid",
      "label": "Paid, amount not stated",
      "evidence": "Competitive salary and company benefits",
      "source": "text",
      "mark": "Competitive salary"
+    },
+    "mode": {
+     "value": "remote",
+     "label": "Remote",
+     "evidence": "Remote-first, work-from-home arrangement (may vary depending on the nature of the role and team)",
+     "source": "text",
+     "mark": "Remote-first"
     }
    },
    "department": null,
    "excerpt": "Remote-first, work-from-home arrangement (may vary depending on the nature of the role and team) If you would like more information about how your data is processed, please contact us.",
    "posted_at": "2026-11-12T03:31:11-05:00",
    "first_seen": "2026-11-12T10:56:18+00:00",
-   "last_seen": "2026-12-11T03:19:54+00:00",
+   "last_seen": "2026-12-11T20:44:15+00:00",
    "changed_at": null,
    "status": "open",
    "closed_at": null
@@ -632,6 +701,68 @@
    "closed_at": null
   },
   {
+   "id": "workday:mastercard:CorporateCareers:R-287599",
+   "slug": "mastercard-product-management-intern-summer-2027-dubai-uae-ua-701f92",
+   "employer": "Mastercard",
+   "board": "workday:mastercard:CorporateCareers",
+   "system": "workday",
+   "title": "Product Management Intern, Summer 2027",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Dubai-United-Arab-Emirates/Product-Management-Intern--Summer-2027---Dubai--UAE--UAE-Nationals-Preferred-_R-287599-1",
+   "places": [
+    {
+     "emirate": "Dubai",
+     "raw": "Dubai, United Arab Emirates"
+    }
+   ],
+   "elsewhere": 0,
+   "kind": "internship",
+   "kind_reason": "title says \"Intern\"",
+   "fields": [
+    "Product and design"
+   ],
+   "skills": [
+    "Product management"
+   ],
+   "facts": {
+    "duration": {
+     "value": "10-12-week",
+     "label": "10 to 12 weeks",
+     "evidence": "Available to work full-time for 10-12 weeks starting June 2027",
+     "source": "text",
+     "mark": "10-12 weeks"
+    },
+    "eligibility": {
+     "value": "nationals_preferred",
+     "label": "UAE nationals preferred",
+     "evidence": "Product Management Intern, Summer 2027 – Dubai, UAE (UAE Nationals Preferred)",
+     "source": "title",
+     "mark": "UAE Nationals"
+    },
+    "stage": {
+     "value": "penultimate",
+     "label": "Penultimate-year students (Bachelor's, Master's)",
+     "evidence": "Penultimate Year Students currently enrolled in a Bachelor’s or Master’s degree, with an anticipated graduation date between Dec 2027 to July 2028.",
+     "source": "text",
+     "mark": "Penultimate Year"
+    },
+    "start": {
+     "value": "when",
+     "label": "Summer 2027",
+     "evidence": "Product Management Intern, Summer 2027 – Dubai, UAE (UAE Nationals Preferred)",
+     "source": "title",
+     "mark": "Summer 2027"
+    }
+   },
+   "department": null,
+   "excerpt": "Product Management Intern, Summer 2027 – Dubai, UAE (UAE Nationals Preferred) Why join Mastercard’s internship program?",
+   "posted_at": "2026-11-06T00:00:00+00:00",
+   "first_seen": "2026-11-11T04:40:34+00:00",
+   "last_seen": "2026-12-11T20:44:15+00:00",
+   "changed_at": null,
+   "status": "open",
+   "closed_at": null
+  },
+  {
    "id": "greenhouse:binance:5020282101",
    "slug": "binance-binance-accelerator-program-vip-institutional-sale-34dfc8",
    "employer": "Binance",
@@ -660,20 +791,6 @@
     "Marketing"
    ],
    "facts": {
-    "duration": {
-     "value": "3-6-month",
-     "label": "3 to 6 months",
-     "evidence": "Binance Accelerator Program (BAP) is a 3-6 month internship program designed for Early Career talent to have firsthand experience in the rapidly expanding digital assets space.",
-     "source": "text",
-     "mark": "3-6 month"
-    },
-    "mode": {
-     "value": "remote",
-     "label": "Remote",
-     "evidence": "Remote-first, work-from-home arrangement (may vary depending on the nature of the role and team)",
-     "source": "text",
-     "mark": "Remote-first"
-    },
     "pay": {
      "value": "paid",
      "label": "Paid, amount not stated",
@@ -681,19 +798,33 @@
      "source": "text",
      "mark": "Competitive salary"
     },
+    "duration": {
+     "value": "3-6-month",
+     "label": "3 to 6 months",
+     "evidence": "Binance Accelerator Program (BAP) is a 3-6 month internship program designed for Early Career talent to have firsthand experience in the rapidly expanding digital assets space.",
+     "source": "text",
+     "mark": "3-6 month"
+    },
     "stage": {
      "value": "enrolled",
      "label": "Current students",
      "evidence": "Current university students and recent graduates.",
      "source": "text",
      "mark": "university students"
+    },
+    "mode": {
+     "value": "remote",
+     "label": "Remote",
+     "evidence": "Remote-first, work-from-home arrangement (may vary depending on the nature of the role and team)",
+     "source": "text",
+     "mark": "Remote-first"
     }
    },
    "department": null,
    "excerpt": "Binance Accelerator Program (BAP) is a 3-6 month internship program designed for Early Career talent to have firsthand experience in the rapidly expanding digital assets space. You will be given the opportunity to develop your skills at Binance and understand what it’s like to work at the world's…",
    "posted_at": "2026-11-05T08:23:18-05:00",
    "first_seen": "2026-11-11T04:40:34+00:00",
-   "last_seen": "2026-12-11T03:19:54+00:00",
+   "last_seen": "2026-12-11T20:44:15+00:00",
    "changed_at": "2026-11-12T18:51:03+00:00",
    "status": "open",
    "closed_at": null
@@ -746,7 +877,7 @@
    "excerpt": "Depending on your role, you may collaborate with teammates, systems, and leaders across DoorDash and Wolt. We’re looking for an Emirati Rider Engagement Associate to join our UAE team.",
    "posted_at": "2026-11-04T22:56:03-05:00",
    "first_seen": "2026-11-11T04:40:34+00:00",
-   "last_seen": "2026-12-11T03:19:54+00:00",
+   "last_seen": "2026-12-11T20:44:15+00:00",
    "changed_at": null,
    "status": "open",
    "closed_at": null
@@ -823,7 +954,7 @@
    "excerpt": "The internship starts mid-June 2027 and has a duration of 12 weeks. At Amazon Web Services (AWS), you will grow into the high-impact, visionary person you know you're ready to be, taking on new challenges and developing new skills every day in our AI-first cloud environment.",
    "posted_at": "2026-10-27T00:00:00+00:00",
    "first_seen": "2026-11-11T04:40:34+00:00",
-   "last_seen": "2026-12-11T03:19:54+00:00",
+   "last_seen": "2026-12-11T20:44:15+00:00",
    "changed_at": null,
    "status": "open",
    "closed_at": null
@@ -1000,7 +1131,7 @@
    "excerpt": "Regulatory Affairs Intern opportunity is open UAE Nationals As a Regulatory Affairs Intern, you will gain valuable exposure to the pharmaceutical industry and learn how innovative medicines are registered, maintained, and made available to patients in compliance with local regulations.",
    "posted_at": "2026-10-21T00:00:00+00:00",
    "first_seen": "2026-11-11T04:40:34+00:00",
-   "last_seen": "2026-12-07T07:53:19+00:00",
+   "last_seen": "2026-12-11T20:44:15+00:00",
    "changed_at": null,
    "status": "open",
    "closed_at": null
@@ -1044,7 +1175,7 @@
    "excerpt": "In this role, you will be a key driver behind our continued growth and success. With our commitment to innovation, you will seek out, develop, and help implement strategic initiatives for improved efficiency and productivity.",
    "posted_at": "2026-10-21T00:00:00+00:00",
    "first_seen": "2026-11-11T04:40:34+00:00",
-   "last_seen": "2026-11-30T07:59:40+00:00",
+   "last_seen": "2026-12-11T20:44:15+00:00",
    "changed_at": null,
    "status": "open",
    "closed_at": null
@@ -1077,13 +1208,6 @@
     "Sales"
    ],
    "facts": {
-    "mode": {
-     "value": "remote",
-     "label": "Remote",
-     "evidence": "Remote-first, work-from-home arrangement (may vary depending on the nature of the role and team)",
-     "source": "text",
-     "mark": "Remote-first"
-    },
     "pay": {
      "value": "paid",
      "label": "Paid, amount not stated",
@@ -1097,13 +1221,20 @@
      "evidence": "Recently completed a Bachelor's degree (Master's preferred) in finance, engineering, mathematics, or a related field",
      "source": "text",
      "mark": "Recently completed"
+    },
+    "mode": {
+     "value": "remote",
+     "label": "Remote",
+     "evidence": "Remote-first, work-from-home arrangement (may vary depending on the nature of the role and team)",
+     "source": "text",
+     "mark": "Remote-first"
     }
    },
    "department": null,
    "excerpt": "Prior internship or up to 3 years of experience in trading, sales & trading, or financial markets preferred; exposure to the OTC trade lifecycle is a plus Remote-first, work-from-home arrangement (may vary depending on the nature of the role and team)",
    "posted_at": "2026-10-20T04:50:25-04:00",
    "first_seen": "2026-11-11T04:40:34+00:00",
-   "last_seen": "2026-12-11T03:19:54+00:00",
+   "last_seen": "2026-12-11T20:44:15+00:00",
    "changed_at": "2026-11-26T15:02:13+00:00",
    "status": "open",
    "closed_at": null
@@ -1198,20 +1329,6 @@
     "Operations and logistics"
    ],
    "facts": {
-    "duration": {
-     "value": "3-6-month",
-     "label": "3 to 6 months",
-     "evidence": "Binance Accelerator Program (BAP) is a 3-6 month internship program designed for Early Career talent to have firsthand experience in the rapidly expanding digital assets space.",
-     "source": "text",
-     "mark": "3-6 month"
-    },
-    "mode": {
-     "value": "remote",
-     "label": "Remote",
-     "evidence": "Remote-first, work-from-home arrangement (may vary depending on the nature of the role and team)",
-     "source": "text",
-     "mark": "Remote-first"
-    },
     "pay": {
      "value": "paid",
      "label": "Paid, amount not stated",
@@ -1219,19 +1336,33 @@
      "source": "text",
      "mark": "Competitive salary"
     },
+    "duration": {
+     "value": "3-6-month",
+     "label": "3 to 6 months",
+     "evidence": "Binance Accelerator Program (BAP) is a 3-6 month internship program designed for Early Career talent to have firsthand experience in the rapidly expanding digital assets space.",
+     "source": "text",
+     "mark": "3-6 month"
+    },
     "stage": {
      "value": "enrolled",
      "label": "Current students",
      "evidence": "Current university students and recent graduates.",
      "source": "text",
      "mark": "university students"
+    },
+    "mode": {
+     "value": "remote",
+     "label": "Remote",
+     "evidence": "Remote-first, work-from-home arrangement (may vary depending on the nature of the role and team)",
+     "source": "text",
+     "mark": "Remote-first"
     }
    },
    "department": null,
    "excerpt": "Binance Accelerator Program (BAP) is a 3-6 month internship program designed for Early Career talent to have firsthand experience in the rapidly expanding digital assets space. You will be given the opportunity to develop your skills at Binance and understand what it’s like to work at the world's…",
    "posted_at": "2026-10-14T05:54:32-04:00",
    "first_seen": "2026-11-26T15:02:13+00:00",
-   "last_seen": "2026-12-11T03:19:54+00:00",
+   "last_seen": "2026-12-11T20:44:15+00:00",
    "changed_at": null,
    "status": "open",
    "closed_at": null
@@ -1264,20 +1395,6 @@
     "Public relations"
    ],
    "facts": {
-    "duration": {
-     "value": "3-6-month",
-     "label": "3 to 6 months",
-     "evidence": "Binance Accelerator Program (BAP) is a 3-6 month internship program designed for Early Career talent to have firsthand experience in the rapidly expanding digital assets space.",
-     "source": "text",
-     "mark": "3-6 month"
-    },
-    "mode": {
-     "value": "remote",
-     "label": "Remote",
-     "evidence": "Remote-first, work-from-home arrangement (may vary depending on the nature of the role and team)",
-     "source": "text",
-     "mark": "Remote-first"
-    },
     "pay": {
      "value": "paid",
      "label": "Paid, amount not stated",
@@ -1285,19 +1402,33 @@
      "source": "text",
      "mark": "Competitive salary"
     },
+    "duration": {
+     "value": "3-6-month",
+     "label": "3 to 6 months",
+     "evidence": "Binance Accelerator Program (BAP) is a 3-6 month internship program designed for Early Career talent to have firsthand experience in the rapidly expanding digital assets space.",
+     "source": "text",
+     "mark": "3-6 month"
+    },
     "stage": {
      "value": "enrolled",
      "label": "Current students",
      "evidence": "Current university students and recent graduates.",
      "source": "text",
      "mark": "university students"
+    },
+    "mode": {
+     "value": "remote",
+     "label": "Remote",
+     "evidence": "Remote-first, work-from-home arrangement (may vary depending on the nature of the role and team)",
+     "source": "text",
+     "mark": "Remote-first"
     }
    },
    "department": null,
    "excerpt": "Binance Accelerator Program (BAP) is a 3-6 month internship program designed for Early Career talent to have firsthand experience in the rapidly expanding digital assets space. You will be given the opportunity to develop your skills at Binance and understand what it’s like to work at the world's…",
    "posted_at": "2026-10-14T05:29:43-04:00",
    "first_seen": "2026-11-11T04:40:34+00:00",
-   "last_seen": "2026-12-11T03:19:54+00:00",
+   "last_seen": "2026-12-11T20:44:15+00:00",
    "changed_at": "2026-11-18T21:51:22+00:00",
    "status": "open",
    "closed_at": null
@@ -1331,26 +1462,26 @@
     "Process improvement"
    ],
    "facts": {
-    "mode": {
-     "value": "remote",
-     "label": "Remote",
-     "evidence": "Remote-first, work-from-home arrangement (may vary depending on the nature of the role and team)",
-     "source": "text",
-     "mark": "Remote-first"
-    },
     "pay": {
      "value": "paid",
      "label": "Paid, amount not stated",
      "evidence": "Competitive salary and company benefits",
      "source": "text",
      "mark": "Competitive salary"
+    },
+    "mode": {
+     "value": "remote",
+     "label": "Remote",
+     "evidence": "Remote-first, work-from-home arrangement (may vary depending on the nature of the role and team)",
+     "source": "text",
+     "mark": "Remote-first"
     }
    },
    "department": null,
    "excerpt": "Remote-first, work-from-home arrangement (may vary depending on the nature of the role and team) If you would like more information about how your data is processed, please contact us.",
    "posted_at": "2026-10-14T02:41:18-04:00",
    "first_seen": "2026-11-11T04:40:34+00:00",
-   "last_seen": "2026-12-11T03:19:54+00:00",
+   "last_seen": "2026-12-11T20:44:15+00:00",
    "changed_at": null,
    "status": "open",
    "closed_at": null
@@ -1381,20 +1512,6 @@
     "Marketing"
    ],
    "facts": {
-    "duration": {
-     "value": "3-6-month",
-     "label": "3 to 6 months",
-     "evidence": "Binance Accelerator Program (BAP) is a 3-6 month internship program designed for Early Career talent to have firsthand experience in the rapidly expanding digital assets space.",
-     "source": "text",
-     "mark": "3-6 month"
-    },
-    "mode": {
-     "value": "remote",
-     "label": "Remote",
-     "evidence": "Remote-first, work-from-home arrangement (may vary depending on the nature of the role and team)",
-     "source": "text",
-     "mark": "Remote-first"
-    },
     "pay": {
      "value": "paid",
      "label": "Paid, amount not stated",
@@ -1402,19 +1519,33 @@
      "source": "text",
      "mark": "Competitive salary"
     },
+    "duration": {
+     "value": "3-6-month",
+     "label": "3 to 6 months",
+     "evidence": "Binance Accelerator Program (BAP) is a 3-6 month internship program designed for Early Career talent to have firsthand experience in the rapidly expanding digital assets space.",
+     "source": "text",
+     "mark": "3-6 month"
+    },
     "stage": {
      "value": "enrolled",
      "label": "Current students",
      "evidence": "Current university students and recent graduates.",
      "source": "text",
      "mark": "university students"
+    },
+    "mode": {
+     "value": "remote",
+     "label": "Remote",
+     "evidence": "Remote-first, work-from-home arrangement (may vary depending on the nature of the role and team)",
+     "source": "text",
+     "mark": "Remote-first"
     }
    },
    "department": null,
    "excerpt": "Binance Accelerator Program (BAP) is a 3-6 month internship program designed for Early Career talent to have firsthand experience in the rapidly expanding digital assets space. You will be given the opportunity to develop your skills at Binance and understand what it’s like to work at the world's…",
    "posted_at": "2026-10-14T00:45:55-04:00",
    "first_seen": "2026-11-11T04:40:34+00:00",
-   "last_seen": "2026-12-11T03:19:54+00:00",
+   "last_seen": "2026-12-11T20:44:15+00:00",
    "changed_at": "2026-11-12T10:56:18+00:00",
    "status": "open",
    "closed_at": null
@@ -1529,7 +1660,7 @@
    "excerpt": "Amazon data centers are large-scale, high-density facilities where you will help change the face of cloud technology in the region — and your work will directly impact millions of customers.",
    "posted_at": "2026-10-09T00:00:00+00:00",
    "first_seen": "2026-11-11T04:40:34+00:00",
-   "last_seen": "2026-12-11T03:19:54+00:00",
+   "last_seen": "2026-12-11T20:44:15+00:00",
    "changed_at": null,
    "status": "open",
    "closed_at": null
@@ -1598,7 +1729,7 @@
    "excerpt": "As an Engineering Operations Technician Intern at Amazon Web Services (AWS), you will get hands-on experience with the critical infrastructure behind Amazon's global data centers — and your work will directly impact millions of customers worldwide.",
    "posted_at": "2026-10-09T00:00:00+00:00",
    "first_seen": "2026-11-11T04:40:34+00:00",
-   "last_seen": "2026-12-11T03:19:54+00:00",
+   "last_seen": "2026-12-11T20:44:15+00:00",
    "changed_at": null,
    "status": "open",
    "closed_at": null
@@ -1652,7 +1783,7 @@
    "excerpt": "Cohorts: June (yearly) | Function: Multiple, apply once and tell us where you want to build Whether you're a recent graduate or early in your career with up to two years of experience, this is where you'll do real meaningful work, alongside some of the most ambitious people in the region.",
    "posted_at": "2026-10-05T10:12:06-04:00",
    "first_seen": "2026-11-11T04:40:34+00:00",
-   "last_seen": "2026-12-11T03:19:54+00:00",
+   "last_seen": "2026-12-11T20:44:15+00:00",
    "changed_at": null,
    "status": "open",
    "closed_at": null
@@ -1706,7 +1837,7 @@
    "excerpt": "Cohorts: January & June (Yearly) | Function: Multiple, apply once and tell us where you want to build The Internship Program is built for students who don't want to sit on the sidelines.",
    "posted_at": "2026-10-04T23:20:00-04:00",
    "first_seen": "2026-11-11T04:40:34+00:00",
-   "last_seen": "2026-12-11T03:19:54+00:00",
+   "last_seen": "2026-12-11T20:44:15+00:00",
    "changed_at": null,
    "status": "open",
    "closed_at": null
@@ -1755,7 +1886,7 @@
    "excerpt": "Engineering & Business Development | Students & Recent Graduates | UAE Ready to launch your career into something bigger?",
    "posted_at": "2026-09-28T12:55:36.198000+00:00",
    "first_seen": "2026-11-11T04:40:34+00:00",
-   "last_seen": "2026-12-11T03:19:54+00:00",
+   "last_seen": "2026-12-11T20:44:15+00:00",
    "changed_at": null,
    "status": "open",
    "closed_at": null
@@ -1817,7 +1948,7 @@
    "excerpt": "Are you willing to dive deep to develop those solutions and deliver results? As a Program Manager Intern you will join one of our operations, retail, or seller services teams.",
    "posted_at": "2026-09-23T00:00:00+00:00",
    "first_seen": "2026-11-11T04:40:34+00:00",
-   "last_seen": "2026-12-11T03:19:54+00:00",
+   "last_seen": "2026-12-11T20:44:15+00:00",
    "changed_at": null,
    "status": "open",
    "closed_at": null
@@ -1879,7 +2010,7 @@
    "excerpt": "The Amazon University Talent Acquisition Team is looking for ambitious students to join us as Operations Intern, working in one of our core businesses, Amazon Operations. Our internships are educational opportunities intended to allow you, our future managers, to discover how we lead and develop our…",
    "posted_at": "2026-09-23T00:00:00+00:00",
    "first_seen": "2026-11-11T04:40:34+00:00",
-   "last_seen": "2026-12-11T03:19:54+00:00",
+   "last_seen": "2026-12-11T20:44:15+00:00",
    "changed_at": null,
    "status": "open",
    "closed_at": null
@@ -1941,7 +2072,7 @@
    "excerpt": "The Facilities Coordinator Intern will be responsible for the leadership/development and coaching of the team. This role also leads the technical team in providing both a reactive and pro-active maintenance service on all operational equipment and facilities infrastructure within the Fulfilment…",
    "posted_at": "2026-09-23T00:00:00+00:00",
    "first_seen": "2026-11-11T04:40:34+00:00",
-   "last_seen": "2026-12-11T03:19:54+00:00",
+   "last_seen": "2026-12-11T20:44:15+00:00",
    "changed_at": null,
    "status": "open",
    "closed_at": null
@@ -1992,7 +2123,7 @@
    "excerpt": "As an Early Career Talent (ECT) Cloud Sales Representative at AWS, you will further develop, and be responsible for, customer acquisition, growth, and support and contribute to the strategic priorities for the region.",
    "posted_at": "2026-09-23T00:00:00+00:00",
    "first_seen": "2026-11-11T04:40:34+00:00",
-   "last_seen": "2026-12-11T03:19:54+00:00",
+   "last_seen": "2026-12-11T20:44:15+00:00",
    "changed_at": null,
    "status": "open",
    "closed_at": null
@@ -2045,7 +2176,7 @@
    "excerpt": "As part of our team, you’ll have the opportunity to work on the core of cutting-edge foundation model training, alongside world-class researchers, data scientists, and engineers, tackling the most fundamental and impactful challenges in AI development.",
    "posted_at": "2026-09-09T06:32:55.734000+00:00",
    "first_seen": "2026-11-11T04:40:34+00:00",
-   "last_seen": "2026-12-11T03:19:54+00:00",
+   "last_seen": "2026-12-11T20:44:15+00:00",
    "changed_at": null,
    "status": "open",
    "closed_at": null
@@ -2105,7 +2236,7 @@
    "excerpt": "AWS have an exciting Electrical & Mechanical Engineering Operations Traineeship opportunity in Dubai available for a UAE national with family book. Amazon Web Services (AWS) is growing rapidly, and we are looking for Engineering Operations Technician Trainees to join our expanding Data Center team…",
    "posted_at": "2026-09-04T00:00:00+00:00",
    "first_seen": "2026-11-11T04:40:34+00:00",
-   "last_seen": "2026-12-11T03:19:54+00:00",
+   "last_seen": "2026-12-11T20:44:15+00:00",
    "changed_at": null,
    "status": "open",
    "closed_at": null
@@ -2151,7 +2282,7 @@
    "excerpt": "Are you an Emirati student looking for an exciting opportunity to kickstart your career in the gaming industry? Tamatem Games is thrilled to offer a internship program or entry-level full-time roles , exclusively for talented Emirati students and fresh graduates who are passionate about the mobile…",
    "posted_at": "2026-08-17T00:00:00+00:00",
    "first_seen": "2026-11-11T04:40:34+00:00",
-   "last_seen": "2026-12-11T03:19:54+00:00",
+   "last_seen": "2026-12-11T20:44:15+00:00",
    "changed_at": null,
    "status": "open",
    "closed_at": null
@@ -2197,7 +2328,7 @@
    "excerpt": "We are looking for a driven and client-focused Junior Account Executive to support the growth and servicing of key eCommerce and cross-border logistics accounts.",
    "posted_at": "2026-05-22T00:00:00+00:00",
    "first_seen": "2026-11-11T04:40:34+00:00",
-   "last_seen": "2026-12-11T03:19:54+00:00",
+   "last_seen": "2026-12-11T20:44:15+00:00",
    "changed_at": null,
    "status": "open",
    "closed_at": null
@@ -2257,7 +2388,7 @@
    "excerpt": "If this sounds like you: curious, driven, and ready to build, we’d love to meet you Our Flagship Builders Program is designed for ambitious graduates ready to step into real responsibility from day one.",
    "posted_at": "2026-04-27T05:39:41-04:00",
    "first_seen": "2026-11-11T04:40:34+00:00",
-   "last_seen": "2026-12-11T03:19:54+00:00",
+   "last_seen": "2026-12-11T20:44:15+00:00",
    "changed_at": null,
    "status": "open",
    "closed_at": null
@@ -2316,7 +2447,7 @@
    "excerpt": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. Our interns and new graduates work on real projects that affect how our business runs, giving them the opportunity to make a tangible impact on the…",
    "posted_at": "2026-03-31T00:00:00+00:00",
    "first_seen": "2026-11-11T04:40:34+00:00",
-   "last_seen": "2026-12-11T03:19:54+00:00",
+   "last_seen": "2026-12-11T20:44:15+00:00",
    "changed_at": null,
    "status": "open",
    "closed_at": null
@@ -2371,7 +2502,7 @@
    "excerpt": "Are you a self-starter with a passion for e-commerce, looking to expand your retail skillset and shaping the way the biggest brands work with Amazon? As Brand Specialist, you will be part of the Amazon Vendor Services (AVS) team, which provides a suite of services designed to help Amazon's most…",
    "posted_at": "2026-03-06T00:00:00+00:00",
    "first_seen": "2026-11-11T04:40:34+00:00",
-   "last_seen": "2026-12-11T03:19:54+00:00",
+   "last_seen": "2026-12-11T20:44:15+00:00",
    "changed_at": null,
    "status": "open",
    "closed_at": null
@@ -2421,7 +2552,7 @@
    "excerpt": "Are you an Emirati student looking for an exciting opportunity to kickstart your career in the gaming industry? Tamatem Games is thrilled to offer a internship program or entry-level full-time roles , exclusively for talented Emirati students and fresh graduates who are passionate about the mobile…",
    "posted_at": "2025-10-15T00:00:00+00:00",
    "first_seen": "2026-11-11T04:40:34+00:00",
-   "last_seen": "2026-12-11T03:19:54+00:00",
+   "last_seen": "2026-12-11T20:44:15+00:00",
    "changed_at": null,
    "status": "open",
    "closed_at": null
@@ -3330,68 +3461,6 @@
    "changed_at": null,
    "status": "closed",
    "closed_at": "2026-12-06T23:16:09+00:00"
-  },
-  {
-   "id": "workday:mastercard:Campus:R-287599",
-   "slug": "mastercard-product-management-intern-summer-2027-dubai-uae-ua-679e73",
-   "employer": "Mastercard",
-   "board": "workday:mastercard:Campus",
-   "system": "workday",
-   "title": "Product Management Intern, Summer 2027",
-   "url": "https://mastercard.wd1.myworkdayjobs.com/Campus/job/Dubai-United-Arab-Emirates/Product-Management-Intern--Summer-2027---Dubai--UAE--UAE-Nationals-Preferred-_R-287599",
-   "places": [
-    {
-     "emirate": "Dubai",
-     "raw": "Dubai, United Arab Emirates"
-    }
-   ],
-   "elsewhere": 0,
-   "kind": "internship",
-   "kind_reason": "title says \"Intern\"",
-   "fields": [
-    "Product and design"
-   ],
-   "skills": [
-    "Product management"
-   ],
-   "facts": {
-    "duration": {
-     "value": "10-12-week",
-     "label": "10 to 12 weeks",
-     "evidence": "Available to work full-time for 10-12 weeks starting June 2027",
-     "source": "text",
-     "mark": "10-12 weeks"
-    },
-    "eligibility": {
-     "value": "nationals_preferred",
-     "label": "UAE nationals preferred",
-     "evidence": "Product Management Intern, Summer 2027 – Dubai, UAE (UAE Nationals Preferred)",
-     "source": "title",
-     "mark": "UAE Nationals"
-    },
-    "stage": {
-     "value": "penultimate",
-     "label": "Penultimate-year students (Bachelor's, Master's)",
-     "evidence": "Penultimate Year Students currently enrolled in a Bachelor’s or Master’s degree, with an anticipated graduation date between Dec 2027 to July 2028.",
-     "source": "text",
-     "mark": "Penultimate Year"
-    },
-    "start": {
-     "value": "when",
-     "label": "Summer 2027",
-     "evidence": "Product Management Intern, Summer 2027 – Dubai, UAE (UAE Nationals Preferred)",
-     "source": "title",
-     "mark": "Summer 2027"
-    }
-   },
-   "department": null,
-   "excerpt": "Product Management Intern, Summer 2027 – Dubai, UAE (UAE Nationals Preferred) Why join Mastercard’s internship program?",
-   "posted_at": "2026-11-06T00:00:00+00:00",
-   "first_seen": "2026-11-11T04:40:34+00:00",
-   "last_seen": "2026-11-23T00:47:36+00:00",
-   "changed_at": null,
-   "status": "closed",
-   "closed_at": "2026-11-28T01:54:43+00:00"
   },
   {
    "id": "greenhouse:binance:5025885101",
@@ -4353,11 +4422,11 @@
    "system": "amazon",
    "home": "https://www.amazon.jobs/en/locations/dubai-uae",
    "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-11T03:19:54+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
    "error": null,
-   "postings": 85,
-   "uae": 85,
+   "postings": 83,
+   "uae": 83,
    "student": 12
   },
   {
@@ -4366,11 +4435,11 @@
    "system": "greenhouse",
    "home": null,
    "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-11T03:19:54+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
    "error": null,
-   "postings": 226,
-   "uae": 49,
+   "postings": 231,
+   "uae": 51,
    "student": 7
   },
   {
@@ -4379,8 +4448,8 @@
    "system": "greenhouse",
    "home": "https://job-boards.greenhouse.io/tamara",
    "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-11T03:19:54+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
    "error": null,
    "postings": 37,
    "uae": 9,
@@ -4391,12 +4460,12 @@
    "name": "MSD",
    "system": "workday",
    "home": null,
-   "ok": false,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-07T07:53:19+00:00",
-   "error": "HTTP 429",
-   "postings": 5,
-   "uae": 5,
+   "ok": true,
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
+   "error": null,
+   "postings": 3,
+   "uae": 3,
    "student": 2
   },
   {
@@ -4405,7 +4474,7 @@
    "system": "workday",
    "home": null,
    "ok": false,
-   "checked_at": "2026-12-11T03:21:05+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
    "last_ok": "2026-12-05T23:13:01+00:00",
    "error": "HTTP 429",
    "postings": 2,
@@ -4418,8 +4487,8 @@
    "system": "workable",
    "home": null,
    "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-11T03:19:54+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
    "error": null,
    "postings": 6,
    "uae": 2,
@@ -4431,10 +4500,10 @@
    "system": "greenhouse",
    "home": null,
    "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-11T03:19:54+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
    "error": null,
-   "postings": 184,
+   "postings": 185,
    "uae": 16,
    "student": 1
   },
@@ -4444,24 +4513,11 @@
    "system": "lever",
    "home": null,
    "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-11T03:19:54+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
    "error": null,
    "postings": 79,
    "uae": 16,
-   "student": 1
-  },
-  {
-   "key": "workday:salesforce:External_Career_Site",
-   "name": "Salesforce",
-   "system": "workday",
-   "home": null,
-   "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-11T03:19:54+00:00",
-   "error": null,
-   "postings": 15,
-   "uae": 15,
    "student": 1
   },
   {
@@ -4470,11 +4526,24 @@
    "system": "workday",
    "home": null,
    "ok": false,
-   "checked_at": "2026-12-11T03:21:05+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
    "last_ok": "2026-12-10T09:27:27+00:00",
    "error": "HTTP 429",
    "postings": 15,
    "uae": 15,
+   "student": 1
+  },
+  {
+   "key": "workday:salesforce:External_Career_Site",
+   "name": "Salesforce",
+   "system": "workday",
+   "home": null,
+   "ok": true,
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
+   "error": null,
+   "postings": 13,
+   "uae": 13,
    "student": 1
   },
   {
@@ -4483,8 +4552,8 @@
    "system": "lever",
    "home": null,
    "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-11T03:19:54+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
    "error": null,
    "postings": 48,
    "uae": 12,
@@ -4496,7 +4565,7 @@
    "system": "workday",
    "home": null,
    "ok": false,
-   "checked_at": "2026-12-11T03:21:05+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
    "last_ok": "2026-11-29T08:39:51+00:00",
    "error": "HTTP 429",
    "postings": 8,
@@ -4509,7 +4578,7 @@
    "system": "workday",
    "home": null,
    "ok": false,
-   "checked_at": "2026-12-11T03:21:05+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
    "last_ok": "2026-12-07T07:53:19+00:00",
    "error": "HTTP 429",
    "postings": 6,
@@ -4521,10 +4590,10 @@
    "name": "Procter & Gamble",
    "system": "workday",
    "home": null,
-   "ok": false,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-11-30T07:59:40+00:00",
-   "error": "HTTP 429",
+   "ok": true,
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
+   "error": null,
    "postings": 6,
    "uae": 6,
    "student": 1
@@ -4535,11 +4604,24 @@
    "system": "workable",
    "home": null,
    "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-11T03:19:54+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
    "error": null,
    "postings": 12,
    "uae": 5,
+   "student": 1
+  },
+  {
+   "key": "workday:mastercard:CorporateCareers",
+   "name": "Mastercard",
+   "system": "workday",
+   "home": null,
+   "ok": true,
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
+   "error": null,
+   "postings": 4,
+   "uae": 4,
    "student": 1
   },
   {
@@ -4547,12 +4629,25 @@
    "name": "AIG",
    "system": "workday",
    "home": null,
-   "ok": false,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-08T20:18:49+00:00",
-   "error": "HTTP 429",
-   "postings": 3,
-   "uae": 3,
+   "ok": true,
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
+   "error": null,
+   "postings": 2,
+   "uae": 2,
+   "student": 1
+  },
+  {
+   "key": "workday:medtronic:MedtronicCareers",
+   "name": "Medtronic",
+   "system": "workday",
+   "home": null,
+   "ok": true,
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
+   "error": null,
+   "postings": 2,
+   "uae": 2,
    "student": 1
   },
   {
@@ -4561,7 +4656,7 @@
    "system": "workday",
    "home": null,
    "ok": false,
-   "checked_at": "2026-12-11T03:21:05+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
    "last_ok": "2026-12-02T08:52:40+00:00",
    "error": "HTTP 429",
    "postings": 2,
@@ -4574,7 +4669,7 @@
    "system": "workday",
    "home": null,
    "ok": false,
-   "checked_at": "2026-12-11T03:21:05+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
    "last_ok": "2026-12-08T07:37:15+00:00",
    "error": "HTTP 429",
    "postings": 1,
@@ -4587,7 +4682,7 @@
    "system": "workday",
    "home": null,
    "ok": false,
-   "checked_at": "2026-12-11T03:21:05+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
    "last_ok": "2026-11-27T08:13:06+00:00",
    "error": "HTTP 429",
    "postings": 1,
@@ -4599,12 +4694,12 @@
    "name": "KBR",
    "system": "workday",
    "home": null,
-   "ok": false,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-07T21:47:02+00:00",
-   "error": "HTTP 429",
-   "postings": 146,
-   "uae": 146,
+   "ok": true,
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
+   "error": null,
+   "postings": 150,
+   "uae": 150,
    "student": 0
   },
   {
@@ -4613,10 +4708,10 @@
    "system": "greenhouse",
    "home": null,
    "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-11T03:19:54+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
    "error": null,
-   "postings": 158,
+   "postings": 162,
    "uae": 64,
    "student": 0
   },
@@ -4626,8 +4721,8 @@
    "system": "lever",
    "home": null,
    "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-11T03:19:54+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
    "error": null,
    "postings": 44,
    "uae": 44,
@@ -4639,11 +4734,11 @@
    "system": "workable",
    "home": null,
    "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-11T03:19:54+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
    "error": null,
-   "postings": 37,
-   "uae": 21,
+   "postings": 38,
+   "uae": 22,
    "student": 0
   },
   {
@@ -4652,8 +4747,8 @@
    "system": "ashby",
    "home": null,
    "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-11T03:19:54+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
    "error": null,
    "postings": 10,
    "uae": 10,
@@ -4664,10 +4759,10 @@
    "name": "GE Vernova",
    "system": "workday",
    "home": null,
-   "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
+   "ok": false,
+   "checked_at": "2026-12-11T20:46:03+00:00",
    "last_ok": "2026-12-11T03:19:54+00:00",
-   "error": null,
+   "error": "HTTP 429",
    "postings": 9,
    "uae": 9,
    "student": 0
@@ -4678,7 +4773,7 @@
    "system": "workday",
    "home": null,
    "ok": false,
-   "checked_at": "2026-12-11T03:21:05+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
    "last_ok": "2026-11-29T08:39:51+00:00",
    "error": "HTTP 429",
    "postings": 6,
@@ -4691,7 +4786,7 @@
    "system": "workday",
    "home": null,
    "ok": false,
-   "checked_at": "2026-12-11T03:21:05+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
    "last_ok": "2026-12-07T07:53:19+00:00",
    "error": "HTTP 429",
    "postings": 6,
@@ -4704,7 +4799,7 @@
    "system": "workday",
    "home": null,
    "ok": false,
-   "checked_at": "2026-12-11T03:21:05+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
    "last_ok": "2026-11-16T01:55:34+00:00",
    "error": "HTTP 429",
    "postings": 6,
@@ -4717,7 +4812,7 @@
    "system": "workday",
    "home": null,
    "ok": false,
-   "checked_at": "2026-12-11T03:21:05+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
    "last_ok": "2026-12-06T23:16:09+00:00",
    "error": "HTTP 429",
    "postings": 6,
@@ -4730,8 +4825,8 @@
    "system": "greenhouse",
    "home": "https://www.careem.com/en-AE/careers/",
    "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-11T03:19:54+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
    "error": null,
    "postings": 8,
    "uae": 4,
@@ -4743,7 +4838,7 @@
    "system": "workday",
    "home": null,
    "ok": false,
-   "checked_at": "2026-12-11T03:21:05+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
    "last_ok": "2026-11-30T21:18:02+00:00",
    "error": "HTTP 429",
    "postings": 4,
@@ -4756,10 +4851,10 @@
    "system": "ashby",
    "home": null,
    "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-11T03:19:54+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
    "error": null,
-   "postings": 110,
+   "postings": 114,
    "uae": 4,
    "student": 0
   },
@@ -4769,10 +4864,10 @@
    "system": "ashby",
    "home": null,
    "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-11T03:19:54+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
    "error": null,
-   "postings": 902,
+   "postings": 904,
    "uae": 4,
    "student": 0
   },
@@ -4782,10 +4877,10 @@
    "system": "greenhouse",
    "home": null,
    "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-11T03:19:54+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
    "error": null,
-   "postings": 161,
+   "postings": 162,
    "uae": 4,
    "student": 0
   },
@@ -4794,10 +4889,10 @@
    "name": "Broadcom",
    "system": "workday",
    "home": null,
-   "ok": false,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-10T09:27:27+00:00",
-   "error": "HTTP 429",
+   "ok": true,
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
+   "error": null,
    "postings": 3,
    "uae": 3,
    "student": 0
@@ -4808,8 +4903,8 @@
    "system": "ashby",
    "home": null,
    "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-11T03:19:54+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
    "error": null,
    "postings": 85,
    "uae": 3,
@@ -4821,10 +4916,10 @@
    "system": "workable",
    "home": null,
    "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-11T03:19:54+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
    "error": null,
-   "postings": 33,
+   "postings": 32,
    "uae": 3,
    "student": 0
   },
@@ -4834,7 +4929,7 @@
    "system": "workday",
    "home": null,
    "ok": false,
-   "checked_at": "2026-12-11T03:21:05+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
    "last_ok": "2026-12-10T09:27:27+00:00",
    "error": "HTTP 429",
    "postings": 3,
@@ -4847,8 +4942,8 @@
    "system": "ashby",
    "home": null,
    "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-11T03:19:54+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
    "error": null,
    "postings": 6,
    "uae": 3,
@@ -4860,10 +4955,10 @@
    "system": "greenhouse",
    "home": null,
    "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-11T03:19:54+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
    "error": null,
-   "postings": 453,
+   "postings": 452,
    "uae": 3,
    "student": 0
   },
@@ -4873,10 +4968,10 @@
    "system": "ashby",
    "home": null,
    "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-11T03:19:54+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
    "error": null,
-   "postings": 527,
+   "postings": 528,
    "uae": 2,
    "student": 0
   },
@@ -4886,7 +4981,7 @@
    "system": "workday",
    "home": null,
    "ok": false,
-   "checked_at": "2026-12-11T03:21:05+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
    "last_ok": "2026-11-25T02:19:45+00:00",
    "error": "HTTP 429",
    "postings": 2,
@@ -4899,7 +4994,7 @@
    "system": "workday",
    "home": null,
    "ok": false,
-   "checked_at": "2026-12-11T03:21:05+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
    "last_ok": "2026-12-09T20:40:45+00:00",
    "error": "HTTP 429",
    "postings": 2,
@@ -4912,10 +5007,10 @@
    "system": "greenhouse",
    "home": null,
    "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-11T03:19:54+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
    "error": null,
-   "postings": 440,
+   "postings": 451,
    "uae": 2,
    "student": 0
   },
@@ -4925,7 +5020,7 @@
    "system": "workday",
    "home": null,
    "ok": false,
-   "checked_at": "2026-12-11T03:21:05+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
    "last_ok": "2026-12-05T23:13:01+00:00",
    "error": "HTTP 429",
    "postings": 2,
@@ -4938,10 +5033,10 @@
    "system": "greenhouse",
    "home": null,
    "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-11T03:19:54+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
    "error": null,
-   "postings": 404,
+   "postings": 402,
    "uae": 2,
    "student": 0
   },
@@ -4950,10 +5045,10 @@
    "name": "S&P Global",
    "system": "workday",
    "home": null,
-   "ok": false,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-11-28T01:54:43+00:00",
-   "error": "HTTP 429",
+   "ok": true,
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
+   "error": null,
    "postings": 2,
    "uae": 2,
    "student": 0
@@ -4963,10 +5058,10 @@
    "name": "Snap",
    "system": "workday",
    "home": null,
-   "ok": false,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-10T09:27:27+00:00",
-   "error": "HTTP 429",
+   "ok": true,
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
+   "error": null,
    "postings": 2,
    "uae": 2,
    "student": 0
@@ -4976,10 +5071,10 @@
    "name": "State Street",
    "system": "workday",
    "home": null,
-   "ok": false,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-04T23:51:10+00:00",
-   "error": "HTTP 429",
+   "ok": true,
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
+   "error": null,
    "postings": 2,
    "uae": 2,
    "student": 0
@@ -4990,8 +5085,8 @@
    "system": "lever",
    "home": null,
    "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-11T03:19:54+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
    "error": null,
    "postings": 12,
    "uae": 1,
@@ -5003,10 +5098,10 @@
    "system": "greenhouse",
    "home": null,
    "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-11T03:19:54+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
    "error": null,
-   "postings": 245,
+   "postings": 249,
    "uae": 1,
    "student": 0
   },
@@ -5016,10 +5111,10 @@
    "system": "lever",
    "home": null,
    "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-11T03:19:54+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
    "error": null,
-   "postings": 25,
+   "postings": 22,
    "uae": 1,
    "student": 0
   },
@@ -5029,10 +5124,10 @@
    "system": "greenhouse",
    "home": null,
    "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-11T03:19:54+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
    "error": null,
-   "postings": 818,
+   "postings": 809,
    "uae": 1,
    "student": 0
   },
@@ -5042,7 +5137,7 @@
    "system": "workday",
    "home": null,
    "ok": false,
-   "checked_at": "2026-12-11T03:21:05+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
    "last_ok": "2026-11-27T08:13:06+00:00",
    "error": "HTTP 429",
    "postings": 1,
@@ -5055,7 +5150,7 @@
    "system": "workday",
    "home": null,
    "ok": false,
-   "checked_at": "2026-12-11T03:21:05+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
    "last_ok": "2026-12-05T23:13:01+00:00",
    "error": "HTTP 429",
    "postings": 1,
@@ -5068,10 +5163,10 @@
    "system": "greenhouse",
    "home": null,
    "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-11T03:19:54+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
    "error": null,
-   "postings": 234,
+   "postings": 228,
    "uae": 1,
    "student": 0
   },
@@ -5081,34 +5176,8 @@
    "system": "workday",
    "home": null,
    "ok": false,
-   "checked_at": "2026-12-11T03:21:05+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
    "last_ok": "2026-12-03T11:24:03+00:00",
-   "error": "HTTP 429",
-   "postings": 1,
-   "uae": 1,
-   "student": 0
-  },
-  {
-   "key": "workday:mastercard:CorporateCareers",
-   "name": "Mastercard",
-   "system": "workday",
-   "home": null,
-   "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-11T03:19:54+00:00",
-   "error": null,
-   "postings": 1,
-   "uae": 1,
-   "student": 0
-  },
-  {
-   "key": "workday:medtronic:MedtronicCareers",
-   "name": "Medtronic",
-   "system": "workday",
-   "home": null,
-   "ok": false,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-08T20:18:49+00:00",
    "error": "HTTP 429",
    "postings": 1,
    "uae": 1,
@@ -5120,7 +5189,7 @@
    "system": "workday",
    "home": null,
    "ok": false,
-   "checked_at": "2026-12-11T03:21:05+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
    "last_ok": "2026-12-07T07:53:19+00:00",
    "error": "HTTP 429",
    "postings": 1,
@@ -5133,7 +5202,7 @@
    "system": "workday",
    "home": null,
    "ok": false,
-   "checked_at": "2026-12-11T03:21:05+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
    "last_ok": "2026-12-07T21:47:02+00:00",
    "error": "HTTP 429",
    "postings": 1,
@@ -5146,8 +5215,8 @@
    "system": "lever",
    "home": null,
    "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-11T03:19:54+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
    "error": null,
    "postings": 309,
    "uae": 1,
@@ -5159,7 +5228,7 @@
    "system": "workday",
    "home": null,
    "ok": false,
-   "checked_at": "2026-12-11T03:21:05+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
    "last_ok": "2026-12-08T20:18:49+00:00",
    "error": "HTTP 429",
    "postings": 1,
@@ -5172,8 +5241,8 @@
    "system": "workday",
    "home": null,
    "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-11T03:19:54+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
    "error": null,
    "postings": 1,
    "uae": 1,
@@ -5184,10 +5253,10 @@
    "name": "Thomson Reuters",
    "system": "workday",
    "home": null,
-   "ok": false,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-08T20:18:49+00:00",
-   "error": "HTTP 429",
+   "ok": true,
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
+   "error": null,
    "postings": 1,
    "uae": 1,
    "student": 0
@@ -5198,8 +5267,8 @@
    "system": "greenhouse",
    "home": null,
    "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-11T03:19:54+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
    "error": null,
    "postings": 42,
    "uae": 1,
@@ -5211,10 +5280,10 @@
    "system": "ashby",
    "home": null,
    "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-11T03:19:54+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
    "error": null,
-   "postings": 104,
+   "postings": 108,
    "uae": 1,
    "student": 0
   },
@@ -5223,10 +5292,10 @@
    "name": "AstraZeneca",
    "system": "workday",
    "home": null,
-   "ok": false,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-11-30T00:00:28+00:00",
-   "error": "HTTP 429",
+   "ok": true,
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
+   "error": null,
    "postings": 0,
    "uae": 0,
    "student": 0
@@ -5237,10 +5306,10 @@
    "system": "greenhouse",
    "home": null,
    "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-11T03:19:54+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
    "error": null,
-   "postings": 386,
+   "postings": 395,
    "uae": 0,
    "student": 0
   },
@@ -5250,8 +5319,8 @@
    "system": "lever",
    "home": null,
    "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-11T03:19:54+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
    "error": null,
    "postings": 99,
    "uae": 0,
@@ -5263,10 +5332,10 @@
    "system": "greenhouse",
    "home": null,
    "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-11T03:19:54+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
    "error": null,
-   "postings": 339,
+   "postings": 344,
    "uae": 0,
    "student": 0
   },
@@ -5276,8 +5345,8 @@
    "system": "greenhouse",
    "home": null,
    "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-11T03:19:54+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
    "error": null,
    "postings": 36,
    "uae": 0,
@@ -5289,7 +5358,7 @@
    "system": "workday",
    "home": null,
    "ok": false,
-   "checked_at": "2026-12-11T03:21:05+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
    "last_ok": "2026-12-08T20:18:49+00:00",
    "error": "HTTP 429",
    "postings": 0,
@@ -5302,8 +5371,8 @@
    "system": "ashby",
    "home": null,
    "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-11T03:19:54+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
    "error": null,
    "postings": 189,
    "uae": 0,
@@ -5315,8 +5384,8 @@
    "system": "greenhouse",
    "home": null,
    "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-11T03:19:54+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
    "error": null,
    "postings": 68,
    "uae": 0,
@@ -5328,8 +5397,8 @@
    "system": "greenhouse",
    "home": null,
    "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-11T03:19:54+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
    "error": null,
    "postings": 98,
    "uae": 0,
@@ -5340,10 +5409,10 @@
    "name": "Roche",
    "system": "workday",
    "home": null,
-   "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
+   "ok": false,
+   "checked_at": "2026-12-11T20:46:03+00:00",
    "last_ok": "2026-12-11T03:19:54+00:00",
-   "error": null,
+   "error": "HTTP 429",
    "postings": 0,
    "uae": 0,
    "student": 0
@@ -5354,7 +5423,7 @@
    "system": "workday",
    "home": null,
    "ok": false,
-   "checked_at": "2026-12-11T03:21:05+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
    "last_ok": "2026-12-10T09:27:27+00:00",
    "error": "HTTP 429",
    "postings": 0,
@@ -5367,7 +5436,7 @@
    "system": "workday",
    "home": null,
    "ok": false,
-   "checked_at": "2026-12-11T03:21:05+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
    "last_ok": "2026-12-05T23:13:01+00:00",
    "error": "HTTP 429",
    "postings": 0,
@@ -5380,8 +5449,8 @@
    "system": "lever",
    "home": null,
    "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-11T03:19:54+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
    "error": null,
    "postings": 0,
    "uae": 0,
@@ -5393,8 +5462,8 @@
    "system": "lever",
    "home": null,
    "ok": true,
-   "checked_at": "2026-12-11T03:21:05+00:00",
-   "last_ok": "2026-12-11T03:19:54+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
+   "last_ok": "2026-12-11T20:44:15+00:00",
    "error": null,
    "postings": 0,
    "uae": 0,
@@ -5406,7 +5475,7 @@
    "system": "workday",
    "home": null,
    "ok": false,
-   "checked_at": "2026-12-11T03:21:05+00:00",
+   "checked_at": "2026-12-11T20:46:03+00:00",
    "last_ok": "2026-12-09T05:36:57+00:00",
    "error": "HTTP 429",
    "postings": 0,
