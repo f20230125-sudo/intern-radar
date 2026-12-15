@@ -19,3 +19,5 @@
 {"at": "2026-12-12T10:59:26+00:00", "kind": "closed", "id": "workday:visa:Visa:REF091304W", "employer": "Visa", "title": "Business Associate", "detail": ""}
 {"at": "2026-12-12T10:59:26+00:00", "kind": "reopened", "id": "workday:mastercard:Campus:R-287599", "employer": "Mastercard", "title": "Product Management Intern, Summer 2027", "detail": ""}
 {"at": "2026-12-13T02:47:25+00:00", "kind": "closed", "id": "workday:novartis:Novartis_Careers:REQ-10090862", "employer": "Novartis", "title": "Marketing Associate - Maseeraty Graduate Program", "detail": ""}
+{"at": "2026-12-15T04:58:17+00:00", "kind": "changed", "id": "amazon:amazon:10589911", "employer": "Amazon", "title": "AWS Commercial Sales Internship", "detail": "url, facts"}
+{"at": "2026-12-15T04:58:17+00:00", "kind": "closed", "id": "amazon:amazon:10557648", "employer": "Amazon", "title": "Early Talent Cloud Sales Representative - UAE nationals, EMEA CSC", "detail": ""}
