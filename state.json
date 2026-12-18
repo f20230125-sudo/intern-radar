@@ -2,241 +2,241 @@
  "boards": {
   "amazon:amazon": {
    "empty_runs": 0,
-   "last_ok": "2026-12-18T01:26:27+00:00",
-   "postings": 83,
-   "uae": 83
+   "last_ok": "2026-12-18T08:03:49+00:00",
+   "postings": 85,
+   "uae": 85
   },
   "ashby:airwallex": {
    "empty_runs": 0,
-   "last_ok": "2026-12-18T01:26:27+00:00",
-   "postings": 530,
+   "last_ok": "2026-12-18T08:03:49+00:00",
+   "postings": 523,
    "uae": 2
   },
   "ashby:cohere": {
    "empty_runs": 0,
-   "last_ok": "2026-12-18T01:26:27+00:00",
-   "postings": 129,
+   "last_ok": "2026-12-18T08:03:49+00:00",
+   "postings": 130,
    "uae": 5
   },
   "ashby:elevenlabs": {
    "empty_runs": 0,
-   "last_ok": "2026-12-18T01:26:27+00:00",
-   "postings": 91,
+   "last_ok": "2026-12-18T08:03:49+00:00",
+   "postings": 89,
    "uae": 3
   },
   "ashby:iceye": {
    "empty_runs": 0,
-   "last_ok": "2026-12-18T01:26:27+00:00",
+   "last_ok": "2026-12-18T08:03:49+00:00",
    "postings": 195,
    "uae": 1
   },
   "ashby:leantech": {
    "empty_runs": 0,
-   "last_ok": "2026-12-18T01:26:27+00:00",
+   "last_ok": "2026-12-18T08:03:49+00:00",
    "postings": 5,
    "uae": 2
   },
   "ashby:openai": {
    "empty_runs": 0,
-   "last_ok": "2026-12-18T01:26:27+00:00",
-   "postings": 886,
+   "last_ok": "2026-12-18T08:03:49+00:00",
+   "postings": 890,
    "uae": 5
   },
   "ashby:uipath": {
    "empty_runs": 0,
-   "last_ok": "2026-12-18T01:26:27+00:00",
+   "last_ok": "2026-12-18T08:03:49+00:00",
    "postings": 109,
    "uae": 1
   },
   "ashby:ziina": {
    "empty_runs": 0,
-   "last_ok": "2026-12-18T01:26:27+00:00",
+   "last_ok": "2026-12-18T08:03:49+00:00",
    "postings": 10,
    "uae": 10
   },
   "greenhouse:binance": {
    "empty_runs": 0,
-   "last_ok": "2026-12-18T01:26:27+00:00",
+   "last_ok": "2026-12-18T08:03:49+00:00",
    "postings": 235,
    "uae": 54
   },
   "greenhouse:braze": {
    "empty_runs": 0,
-   "last_ok": "2026-12-18T01:26:27+00:00",
-   "postings": 388,
+   "last_ok": "2026-12-18T08:03:49+00:00",
+   "postings": 387,
    "uae": 0
   },
   "greenhouse:bybit": {
    "empty_runs": 0,
-   "last_ok": "2026-12-18T01:26:27+00:00",
-   "postings": 170,
-   "uae": 67
+   "last_ok": "2026-12-18T08:03:49+00:00",
+   "postings": 167,
+   "uae": 65
   },
   "greenhouse:careem": {
    "empty_runs": 0,
-   "last_ok": "2026-12-18T01:26:27+00:00",
+   "last_ok": "2026-12-18T08:03:49+00:00",
    "postings": 7,
    "uae": 3
   },
   "greenhouse:celonis": {
    "empty_runs": 0,
-   "last_ok": "2026-12-18T01:26:27+00:00",
+   "last_ok": "2026-12-18T08:03:49+00:00",
    "postings": 253,
    "uae": 1
   },
   "greenhouse:databricks": {
    "empty_runs": 0,
-   "last_ok": "2026-12-18T01:26:27+00:00",
-   "postings": 762,
+   "last_ok": "2026-12-18T08:03:49+00:00",
+   "postings": 752,
    "uae": 3
   },
   "greenhouse:deliveroo": {
    "empty_runs": 0,
-   "last_ok": "2026-12-18T01:26:27+00:00",
+   "last_ok": "2026-12-18T08:03:49+00:00",
    "postings": 190,
    "uae": 17
   },
   "greenhouse:elastic": {
    "empty_runs": 0,
-   "last_ok": "2026-12-18T01:26:27+00:00",
-   "postings": 311,
+   "last_ok": "2026-12-18T08:03:49+00:00",
+   "postings": 309,
    "uae": 0
   },
   "greenhouse:fireblocks": {
    "empty_runs": 0,
-   "last_ok": "2026-12-18T01:26:27+00:00",
+   "last_ok": "2026-12-18T08:03:49+00:00",
    "postings": 39,
    "uae": 0
   },
   "greenhouse:gitlab": {
    "empty_runs": 0,
-   "last_ok": "2026-12-18T01:26:27+00:00",
+   "last_ok": "2026-12-18T08:03:49+00:00",
    "postings": 233,
    "uae": 1
   },
   "greenhouse:inmobi": {
    "empty_runs": 0,
-   "last_ok": "2026-12-18T01:26:27+00:00",
+   "last_ok": "2026-12-18T08:03:49+00:00",
    "postings": 57,
    "uae": 0
   },
   "greenhouse:mongodb": {
    "empty_runs": 0,
-   "last_ok": "2026-12-18T01:26:27+00:00",
-   "postings": 450,
+   "last_ok": "2026-12-18T08:03:49+00:00",
+   "postings": 449,
    "uae": 2
   },
   "greenhouse:okx": {
    "empty_runs": 0,
-   "last_ok": "2026-12-18T01:26:27+00:00",
-   "postings": 407,
+   "last_ok": "2026-12-18T08:03:49+00:00",
+   "postings": 410,
    "uae": 2
   },
   "greenhouse:purestorage": {
    "empty_runs": 0,
-   "last_ok": "2026-12-18T01:26:27+00:00",
-   "postings": 470,
+   "last_ok": "2026-12-18T08:03:49+00:00",
+   "postings": 468,
    "uae": 3
   },
   "greenhouse:ripple": {
    "empty_runs": 0,
-   "last_ok": "2026-12-18T01:26:27+00:00",
+   "last_ok": "2026-12-18T08:03:49+00:00",
    "postings": 99,
    "uae": 0
   },
   "greenhouse:scaleai": {
    "empty_runs": 0,
-   "last_ok": "2026-12-18T01:26:27+00:00",
-   "postings": 154,
+   "last_ok": "2026-12-18T08:03:49+00:00",
+   "postings": 153,
    "uae": 5
   },
   "greenhouse:tamara": {
    "empty_runs": 0,
-   "last_ok": "2026-12-18T01:26:27+00:00",
+   "last_ok": "2026-12-18T08:03:49+00:00",
    "postings": 44,
    "uae": 12
   },
   "greenhouse:thunes": {
    "empty_runs": 0,
-   "last_ok": "2026-12-18T01:26:27+00:00",
+   "last_ok": "2026-12-18T08:03:49+00:00",
    "postings": 37,
    "uae": 1
   },
   "lever:aldar": {
    "empty_runs": 0,
-   "last_ok": "2026-12-18T01:26:27+00:00",
-   "postings": 17,
-   "uae": 17
+   "last_ok": "2026-12-18T08:03:49+00:00",
+   "postings": 18,
+   "uae": 18
   },
   "lever:animocabrands": {
    "empty_runs": 0,
-   "last_ok": "2026-12-18T01:26:27+00:00",
+   "last_ok": "2026-12-18T08:03:49+00:00",
    "postings": 15,
    "uae": 1
   },
   "lever:contentsquare": {
    "empty_runs": 0,
-   "last_ok": "2026-12-18T01:26:27+00:00",
+   "last_ok": "2026-12-18T08:03:49+00:00",
    "postings": 19,
    "uae": 1
   },
   "lever:crypto": {
    "empty_runs": 0,
-   "last_ok": "2026-12-18T01:26:27+00:00",
+   "last_ok": "2026-12-18T08:03:49+00:00",
    "postings": 102,
    "uae": 0
   },
   "lever:ifm-us": {
    "empty_runs": 0,
-   "last_ok": "2026-12-18T01:26:27+00:00",
+   "last_ok": "2026-12-18T08:03:49+00:00",
    "postings": 48,
    "uae": 12
   },
   "lever:loftorbital": {
    "empty_runs": 0,
-   "last_ok": "2026-12-18T01:26:27+00:00",
+   "last_ok": "2026-12-18T08:03:49+00:00",
    "postings": 75,
    "uae": 17
   },
   "lever:palantir": {
    "empty_runs": 0,
-   "last_ok": "2026-12-18T01:26:27+00:00",
+   "last_ok": "2026-12-18T08:03:49+00:00",
    "postings": 314,
    "uae": 0
   },
   "lever:shieldai": {
    "empty_runs": 0,
-   "last_ok": "2026-12-18T01:26:27+00:00",
+   "last_ok": "2026-12-18T08:03:49+00:00",
    "postings": 0,
    "uae": 0
   },
   "lever:spotify": {
    "empty_runs": 0,
-   "last_ok": "2026-12-18T01:26:27+00:00",
+   "last_ok": "2026-12-18T08:03:49+00:00",
    "postings": 0,
    "uae": 0
   },
   "workable:bayutdubizzle": {
    "empty_runs": 0,
-   "last_ok": "2026-12-18T01:26:27+00:00",
-   "postings": 42,
-   "uae": 23
+   "last_ok": "2026-12-18T08:03:49+00:00",
+   "postings": 41,
+   "uae": 22
   },
   "workable:foodics": {
    "empty_runs": 0,
-   "last_ok": "2026-12-18T01:26:27+00:00",
+   "last_ok": "2026-12-18T08:03:49+00:00",
    "postings": 31,
    "uae": 3
   },
   "workable:shipa": {
    "empty_runs": 0,
-   "last_ok": "2026-12-18T01:26:27+00:00",
+   "last_ok": "2026-12-18T08:03:49+00:00",
    "postings": 12,
    "uae": 5
   },
   "workable:tamatem": {
    "empty_runs": 0,
-   "last_ok": "2026-12-18T01:26:27+00:00",
+   "last_ok": "2026-12-18T08:03:49+00:00",
    "postings": 6,
    "uae": 2
   },
@@ -260,7 +260,7 @@
   },
   "workday:aig:aig": {
    "empty_runs": 0,
-   "last_ok": "2026-12-16T01:03:21+00:00",
+   "last_ok": "2026-12-18T08:03:49+00:00",
    "postings": 2,
    "uae": 2
   },
@@ -272,7 +272,7 @@
   },
   "workday:barclays:External_Career_Site_Barclays": {
    "empty_runs": 0,
-   "last_ok": "2026-12-16T01:03:21+00:00",
+   "last_ok": "2026-12-18T08:03:49+00:00",
    "postings": 3,
    "uae": 3
   },
@@ -368,19 +368,19 @@
   },
   "workday:motorolasolutions:Careers": {
    "empty_runs": 0,
-   "last_ok": "2026-12-17T09:38:45+00:00",
+   "last_ok": "2026-12-18T08:03:49+00:00",
    "postings": 1,
    "uae": 1
   },
   "workday:ms:External": {
    "empty_runs": 0,
-   "last_ok": "2026-12-17T21:08:54+00:00",
+   "last_ok": "2026-12-18T08:03:49+00:00",
    "postings": 1,
    "uae": 1
   },
   "workday:msd:SearchJobs": {
    "empty_runs": 0,
-   "last_ok": "2026-12-17T09:38:45+00:00",
+   "last_ok": "2026-12-18T08:03:49+00:00",
    "postings": 1,
    "uae": 1
   },
@@ -416,7 +416,7 @@
   },
   "workday:richemont:broadbean_external": {
    "empty_runs": 0,
-   "last_ok": "2026-12-18T01:26:27+00:00",
+   "last_ok": "2026-12-18T08:03:49+00:00",
    "postings": 8,
    "uae": 8
   },
@@ -440,13 +440,13 @@
   },
   "workday:salesforce:External_Career_Site": {
    "empty_runs": 0,
-   "last_ok": "2026-12-18T01:26:27+00:00",
+   "last_ok": "2026-12-18T08:03:49+00:00",
    "postings": 9,
    "uae": 9
   },
   "workday:salesforce:Futureforce_Internships": {
    "empty_runs": 0,
-   "last_ok": "2026-12-18T01:26:27+00:00",
+   "last_ok": "2026-12-18T08:03:49+00:00",
    "postings": 1,
    "uae": 1
   },
@@ -482,7 +482,7 @@
   },
   "workday:unilever:Unilever_Experienced_Professionals": {
    "empty_runs": 0,
-   "last_ok": "2026-12-17T16:28:43+00:00",
+   "last_ok": "2026-12-18T08:03:49+00:00",
    "postings": 0,
    "uae": 0
   },
@@ -590,7 +590,7 @@
     "id": "amazon:amazon:10529676",
     "kind": "internship",
     "kind_reason": "title says \"trainee\"",
-    "last_seen": "2026-12-18T01:26:27+00:00",
+    "last_seen": "2026-12-18T08:03:49+00:00",
     "places": [
      {
       "emirate": "Dubai",
@@ -705,7 +705,7 @@
     "id": "amazon:amazon:10557554",
     "kind": "internship",
     "kind_reason": "title says \"Intern\"",
-    "last_seen": "2026-12-18T01:26:27+00:00",
+    "last_seen": "2026-12-18T08:03:49+00:00",
     "places": [
      {
       "emirate": "Dubai",
@@ -771,7 +771,7 @@
     "id": "amazon:amazon:10557562",
     "kind": "internship",
     "kind_reason": "title says \"Intern\"",
-    "last_seen": "2026-12-18T01:26:27+00:00",
+    "last_seen": "2026-12-18T08:03:49+00:00",
     "places": [
      {
       "emirate": "Dubai",
@@ -837,7 +837,7 @@
     "id": "amazon:amazon:10557566",
     "kind": "internship",
     "kind_reason": "title says \"Intern\"",
-    "last_seen": "2026-12-18T01:26:27+00:00",
+    "last_seen": "2026-12-18T08:03:49+00:00",
     "places": [
      {
       "emirate": "Dubai",
@@ -963,7 +963,7 @@
     "id": "amazon:amazon:10574530",
     "kind": "internship",
     "kind_reason": "title says \"Internship\"",
-    "last_seen": "2026-12-18T01:26:27+00:00",
+    "last_seen": "2026-12-18T08:03:49+00:00",
     "places": [
      {
       "emirate": "Dubai",
@@ -1033,7 +1033,7 @@
     "id": "amazon:amazon:10574531",
     "kind": "internship",
     "kind_reason": "title says \"Internship\"",
-    "last_seen": "2026-12-18T01:26:27+00:00",
+    "last_seen": "2026-12-18T08:03:49+00:00",
     "places": [
      {
       "emirate": "Dubai",
@@ -1238,7 +1238,7 @@
     "id": "amazon:amazon:10589911",
     "kind": "internship",
     "kind_reason": "title says \"Internship\"",
-    "last_seen": "2026-12-18T01:26:27+00:00",
+    "last_seen": "2026-12-18T08:03:49+00:00",
     "places": [
      {
       "emirate": "Dubai",
@@ -1442,7 +1442,7 @@
     "id": "amazon:amazon:10612531",
     "kind": "internship",
     "kind_reason": "title says \"Internship\"",
-    "last_seen": "2026-12-18T01:26:27+00:00",
+    "last_seen": "2026-12-18T08:03:49+00:00",
     "places": [
      {
       "emirate": "Dubai",
@@ -1523,7 +1523,7 @@
     "id": "amazon:amazon:10615306",
     "kind": "internship",
     "kind_reason": "title says \"Intern\"",
-    "last_seen": "2026-12-18T01:26:27+00:00",
+    "last_seen": "2026-12-18T08:03:49+00:00",
     "places": [
      {
       "emirate": "Dubai",
@@ -1590,7 +1590,7 @@
     "id": "amazon:amazon:10615308",
     "kind": "internship",
     "kind_reason": "title says \"Intern\"",
-    "last_seen": "2026-12-18T01:26:27+00:00",
+    "last_seen": "2026-12-18T08:03:49+00:00",
     "places": [
      {
       "emirate": "Dubai",
@@ -1675,6 +1675,11 @@
    "role": null,
    "rules": 5
   },
+  "amazon:amazon:10627115": {
+   "fingerprint": "48af4ae7da1d8125",
+   "role": null,
+   "rules": 5
+  },
   "amazon:amazon:10627502": {
    "fingerprint": "fe793b450b18779a",
    "role": null,
@@ -1707,6 +1712,11 @@
   },
   "amazon:amazon:10631848": {
    "fingerprint": "40c4f06d4faaf5d3",
+   "role": null,
+   "rules": 5
+  },
+  "amazon:amazon:10632959": {
+   "fingerprint": "83da950c117b95cd",
    "role": null,
    "rules": 5
   },
@@ -1743,7 +1753,7 @@
     "id": "amazon:amazon:3198140",
     "kind": "first_job",
     "kind_reason": "says \"final year of study\"",
-    "last_seen": "2026-12-18T01:26:27+00:00",
+    "last_seen": "2026-12-18T08:03:49+00:00",
     "places": [
      {
       "emirate": "Dubai",
@@ -2109,7 +2119,7 @@
     "id": "greenhouse:binance:5002315101",
     "kind": "internship",
     "kind_reason": "the employer files it as \"Intern (Fixed Term)\"",
-    "last_seen": "2026-12-18T01:26:27+00:00",
+    "last_seen": "2026-12-18T08:03:49+00:00",
     "places": [
      {
       "emirate": "UAE",
@@ -2180,7 +2190,7 @@
     "id": "greenhouse:binance:5002319101",
     "kind": "internship",
     "kind_reason": "the employer files it as \"Intern (Fixed Term)\"",
-    "last_seen": "2026-12-18T01:26:27+00:00",
+    "last_seen": "2026-12-18T08:03:49+00:00",
     "places": [
      {
       "emirate": "UAE",
@@ -2281,7 +2291,7 @@
     "id": "greenhouse:binance:5002599101",
     "kind": "internship",
     "kind_reason": "the employer files it as \"Intern (Fixed Term)\"",
-    "last_seen": "2026-12-18T01:26:27+00:00",
+    "last_seen": "2026-12-18T08:03:49+00:00",
     "places": [
      {
       "emirate": "UAE",
@@ -2356,7 +2366,7 @@
     "id": "greenhouse:binance:5002743101",
     "kind": "internship",
     "kind_reason": "the employer files it as \"Intern (Fixed Term)\"",
-    "last_seen": "2026-12-18T01:26:27+00:00",
+    "last_seen": "2026-12-18T08:03:49+00:00",
     "places": [
      {
       "emirate": "UAE",
@@ -2441,7 +2451,7 @@
     "id": "greenhouse:binance:5005249101",
     "kind": "first_job",
     "kind_reason": "asks for \"up to 3 years of experience\"",
-    "last_seen": "2026-12-18T01:26:27+00:00",
+    "last_seen": "2026-12-18T08:03:49+00:00",
     "places": [
      {
       "emirate": "UAE",
@@ -2572,7 +2582,7 @@
     "id": "greenhouse:binance:5010677101",
     "kind": "internship",
     "kind_reason": "the employer files it as \"Intern (Fixed Term)\"",
-    "last_seen": "2026-12-18T01:26:27+00:00",
+    "last_seen": "2026-12-18T08:03:49+00:00",
     "places": [
      {
       "emirate": "UAE",
@@ -2757,7 +2767,7 @@
     "id": "greenhouse:binance:5020282101",
     "kind": "internship",
     "kind_reason": "the employer files it as \"Intern (Fixed Term)\"",
-    "last_seen": "2026-12-18T01:26:27+00:00",
+    "last_seen": "2026-12-18T08:03:49+00:00",
     "places": [
      {
       "emirate": "UAE",
@@ -2958,7 +2968,7 @@
    "rules": 5
   },
   "greenhouse:binance:5036521101": {
-   "fingerprint": "5fce72aaf8f83e54",
+   "fingerprint": "a6879a38eee24500",
    "role": null,
    "rules": 5
   },
@@ -3239,11 +3249,6 @@
    "role": null,
    "rules": 5
   },
-  "greenhouse:bybit:5019120101": {
-   "fingerprint": "211fbd313492514f",
-   "role": null,
-   "rules": 5
-  },
   "greenhouse:bybit:5019167101": {
    "fingerprint": "d47b8d855b448948",
    "role": null,
@@ -3261,11 +3266,6 @@
   },
   "greenhouse:bybit:5027374101": {
    "fingerprint": "d9b24094b81541e2",
-   "role": null,
-   "rules": 5
-  },
-  "greenhouse:bybit:5029213101": {
-   "fingerprint": "5f3f79e1a99a866a",
    "role": null,
    "rules": 5
   },
@@ -3345,7 +3345,7 @@
    "rules": 5
   },
   "greenhouse:bybit:5058736101": {
-   "fingerprint": "914341b952fc44b4",
+   "fingerprint": "c4c00e3fb4acc955",
    "role": null,
    "rules": 5
   },
@@ -3497,7 +3497,7 @@
     "id": "greenhouse:deliveroo:8353630",
     "kind": "first_job",
     "kind_reason": "asks for \"1–3 years of experience\"",
-    "last_seen": "2026-12-18T01:26:27+00:00",
+    "last_seen": "2026-12-18T08:03:49+00:00",
     "places": [
      {
       "emirate": "Dubai",
@@ -3723,7 +3723,7 @@
     "id": "greenhouse:tamara:4849506101",
     "kind": "first_job",
     "kind_reason": "asks for \"up to two years of experience\"",
-    "last_seen": "2026-12-18T01:26:27+00:00",
+    "last_seen": "2026-12-18T08:03:49+00:00",
     "places": [
      {
       "emirate": "Dubai",
@@ -3857,7 +3857,7 @@
     "id": "greenhouse:tamara:4996993101",
     "kind": "internship",
     "kind_reason": "title says \"Internship\"",
-    "last_seen": "2026-12-18T01:26:27+00:00",
+    "last_seen": "2026-12-18T08:03:49+00:00",
     "places": [
      {
       "emirate": "Dubai",
@@ -3915,7 +3915,7 @@
     "id": "greenhouse:tamara:4997585101",
     "kind": "first_job",
     "kind_reason": "asks for \"up to two years of experience\"",
-    "last_seen": "2026-12-18T01:26:27+00:00",
+    "last_seen": "2026-12-18T08:03:49+00:00",
     "places": [
      {
       "emirate": "Dubai",
@@ -3971,7 +3971,7 @@
     "id": "greenhouse:tamara:5042560101",
     "kind": "internship",
     "kind_reason": "title says \"Intern\"",
-    "last_seen": "2026-12-18T01:26:27+00:00",
+    "last_seen": "2026-12-18T08:03:49+00:00",
     "places": [
      {
       "emirate": "Dubai",
@@ -4020,11 +4020,6 @@
   },
   "lever:aldar:017ddab9-33e8-4fb5-bc7f-b1ef89bd35bc": {
    "fingerprint": "212475d0d9257947",
-   "role": null,
-   "rules": 5
-  },
-  "lever:aldar:11cc81a4-800c-4ec2-8c65-5a485374f267": {
-   "fingerprint": "fc2ae1352ac2ed74",
    "role": null,
    "rules": 5
   },
@@ -4078,6 +4073,11 @@
    "role": null,
    "rules": 5
   },
+  "lever:aldar:9cbfb6e3-1d37-4591-8349-3bf3cd79ec65": {
+   "fingerprint": "d3e3b7e59d225e3f",
+   "role": null,
+   "rules": 5
+  },
   "lever:aldar:a622dad8-6131-4435-a672-2a952bb4ed0f": {
    "fingerprint": "2efde368d1bfa40c",
    "role": null,
@@ -4090,6 +4090,11 @@
   },
   "lever:aldar:e29e1a7d-7794-4de1-a9c4-b078058bc994": {
    "fingerprint": "6874b6f410b56d68",
+   "role": null,
+   "rules": 5
+  },
+  "lever:aldar:f5340ed5-e29b-4597-8ae9-3046ad82b2f2": {
+   "fingerprint": "41f2ef822cee3fb6",
    "role": null,
    "rules": 5
   },
@@ -4147,7 +4152,7 @@
     "id": "lever:ifm-us:08930bb0-7ea7-4ace-a453-2e4cff4a11dc",
     "kind": "internship",
     "kind_reason": "title says \"Internship\"",
-    "last_seen": "2026-12-18T01:26:27+00:00",
+    "last_seen": "2026-12-18T08:03:49+00:00",
     "places": [
      {
       "emirate": "Abu Dhabi",
@@ -4308,7 +4313,7 @@
     "id": "lever:loftorbital:8a38ed2d-48af-4b25-8b57-a75def3f3b70",
     "kind": "graduate",
     "kind_reason": "title says \"Early Careers\"",
-    "last_seen": "2026-12-18T01:26:27+00:00",
+    "last_seen": "2026-12-18T08:03:49+00:00",
     "places": [
      {
       "emirate": "Abu Dhabi",
@@ -4484,11 +4489,6 @@
   },
   "workable:bayutdubizzle:4670CEEAC1": {
    "fingerprint": "030818ad2963d26c",
-   "role": null,
-   "rules": 5
-  },
-  "workable:bayutdubizzle:46C3A2E820": {
-   "fingerprint": "103131d3126057e9",
    "role": null,
    "rules": 5
   },
@@ -4727,7 +4727,7 @@
     "id": "workable:shipa:1D9FF7FE6C",
     "kind": "first_job",
     "kind_reason": "asks for \"1–3 years of experience\"",
-    "last_seen": "2026-12-18T01:26:27+00:00",
+    "last_seen": "2026-12-18T08:03:49+00:00",
     "places": [
      {
       "emirate": "Dubai",
@@ -4804,7 +4804,7 @@
     "id": "workable:tamatem:01D1B7B5AA",
     "kind": "internship",
     "kind_reason": "title says \"Internship\"",
-    "last_seen": "2026-12-18T01:26:27+00:00",
+    "last_seen": "2026-12-18T08:03:49+00:00",
     "places": [
      {
       "emirate": "Abu Dhabi",
@@ -4858,7 +4858,7 @@
     "id": "workable:tamatem:7C1FAA228B",
     "kind": "internship",
     "kind_reason": "title says \"Intern\"",
-    "last_seen": "2026-12-18T01:26:27+00:00",
+    "last_seen": "2026-12-18T08:03:49+00:00",
     "places": [
      {
       "emirate": "Abu Dhabi",
@@ -5079,7 +5079,7 @@
     "id": "workday:aig:aig:JR2604643",
     "kind": "first_job",
     "kind_reason": "title says \"Junior\" and no experience is asked for",
-    "last_seen": "2026-12-16T01:03:21+00:00",
+    "last_seen": "2026-12-18T08:03:49+00:00",
     "places": [
      {
       "emirate": "Dubai",
@@ -5134,7 +5134,7 @@
     "id": "workday:barclays:External_Career_Site_Barclays:JR-0000124444",
     "kind": "internship",
     "kind_reason": "title says \"Internship\"",
-    "last_seen": "2026-12-16T01:03:21+00:00",
+    "last_seen": "2026-12-18T08:03:49+00:00",
     "places": [
      {
       "emirate": "Dubai",
@@ -5193,7 +5193,7 @@
     "id": "workday:barclays:External_Career_Site_Barclays:JR-0000125149",
     "kind": "internship",
     "kind_reason": "title says \"Internship\"",
-    "last_seen": "2026-12-16T01:03:21+00:00",
+    "last_seen": "2026-12-18T08:03:49+00:00",
     "places": [
      {
       "emirate": "Dubai",
@@ -7719,7 +7719,7 @@
     "id": "workday:msd:SearchJobs:R416917",
     "kind": "internship",
     "kind_reason": "title says \"Intern\"",
-    "last_seen": "2026-12-17T09:38:45+00:00",
+    "last_seen": "2026-12-18T08:03:49+00:00",
     "places": [
      {
       "emirate": "Dubai",
@@ -8128,11 +8128,6 @@
    "role": null,
    "rules": 5
   },
-  "workday:richemont:broadbean_external:JR136128": {
-   "fingerprint": "a43c468e01cdbf4a",
-   "role": null,
-   "rules": 5
-  },
   "workday:rockwellautomation:External_Rockwell_Automation:R26-5661": {
    "fingerprint": "0e0be5e793f88af4",
    "role": null,
@@ -8343,7 +8338,7 @@
     "id": "workday:salesforce:External_Career_Site:JR336428",
     "kind": "internship",
     "kind_reason": "title says \"Internship\"",
-    "last_seen": "2026-12-18T01:26:27+00:00",
+    "last_seen": "2026-12-18T08:03:49+00:00",
     "places": [
      {
       "emirate": "Dubai",
@@ -8446,7 +8441,7 @@
     "id": "workday:salesforce:Futureforce_Internships:JR336428",
     "kind": "internship",
     "kind_reason": "title says \"Internship\"",
-    "last_seen": "2026-12-18T01:26:27+00:00",
+    "last_seen": "2026-12-18T08:03:49+00:00",
     "places": [
      {
       "emirate": "Dubai",
