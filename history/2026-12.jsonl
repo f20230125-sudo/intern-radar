@@ -36,3 +36,6 @@
 {"at": "2026-12-22T11:24:52+00:00", "kind": "new", "id": "greenhouse:tamara:5085861101", "employer": "Tamara", "title": "Merchant Acquisition Intern", "detail": "internship"}
 {"at": "2026-12-22T11:24:52+00:00", "kind": "new", "id": "greenhouse:tamara:5085374101", "employer": "Tamara", "title": "Merchant Acquisition Intern", "detail": "internship"}
 {"at": "2026-12-22T19:12:37+00:00", "kind": "closed", "id": "greenhouse:binance:5002315101", "employer": "Binance", "title": "Binance Accelerator Program - TradFI Business Development", "detail": ""}
+{"at": "2026-12-23T15:43:24+00:00", "kind": "new", "id": "amazon:amazon:10636523", "employer": "Amazon", "title": "Brand Specialist - UAE National, Amazon Vendor Services - Retail", "detail": "first_job"}
+{"at": "2026-12-23T15:43:24+00:00", "kind": "changed", "id": "amazon:amazon:10574531", "employer": "Amazon", "title": "Data Center Engineering Operations - 2027 Internship, DCEO", "detail": "title"}
+{"at": "2026-12-23T15:43:24+00:00", "kind": "closed", "id": "greenhouse:tamara:5042560101", "employer": "Tamara", "title": "Instore Operations Intern", "detail": ""}
